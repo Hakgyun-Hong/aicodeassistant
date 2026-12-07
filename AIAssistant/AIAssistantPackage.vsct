@@ -78,6 +78,24 @@
         </Strings>
       </Button>
 
+      <Button guid="guidAIAssistantPackageCmdSet" id="cmdidShowInCodeAtlas" priority="0x0105" type="Button">
+        <Parent guid="guidAIAssistantPackageCmdSet" id="MyMenuGroup" />
+        <Icon guid="ImageCatalogGuid" id="Search" />
+        <CommandFlag>IconIsMoniker</CommandFlag>
+        <Strings>
+          <ButtonText>🗺️ Show in Code Atlas</ButtonText>
+        </Strings>
+      </Button>
+
+      <Button guid="guidAIAssistantPackageCmdSet" id="cmdidShowCallGraphInCodeAtlas" priority="0x0106" type="Button">
+        <Parent guid="guidAIAssistantPackageCmdSet" id="MyMenuGroup" />
+        <Icon guid="ImageCatalogGuid" id="Class" />
+        <CommandFlag>IconIsMoniker</CommandFlag>
+        <Strings>
+          <ButtonText>🔀 Show Call Graph (Callers &amp; Callees)</ButtonText>
+        </Strings>
+      </Button>
+
       <!-- Tools Menu Commands -->
 
       <Button guid="guidAIAssistantPackageCmdSet" id="cmdidOpenChat" priority="0x0100" type="Button">
@@ -125,8 +143,22 @@
           <ButtonText>📖 WPF Auto Manual Generator</ButtonText>
         </Strings>
       </Button>
+
+      <Button guid="guidAIAssistantPackageCmdSet" id="cmdidOpenCodeAtlas" priority="0x0600" type="Button">
+        <Parent guid="guidAIAssistantPackageCmdSet" id="AIAssistantMenuGroup" />
+        <Icon guid="ImageCatalogGuid" id="Class" />
+        <CommandFlag>IconIsMoniker</CommandFlag>
+        <Strings>
+          <ButtonText>🗺️ Code Atlas (Local Call Graph)</ButtonText>
+        </Strings>
+      </Button>
     </Buttons>
   </Commands>
+
+  <KeyBindings>
+    <KeyBinding guid="guidAIAssistantPackageCmdSet" id="cmdidShowInCodeAtlas" editor="guidSourceCodeTextEditor" key1="G" mod1="Control Alt" />
+    <KeyBinding guid="guidAIAssistantPackageCmdSet" id="cmdidShowCallGraphInCodeAtlas" editor="guidSourceCodeTextEditor" key1="G" mod1="Control Alt Shift" />
+  </KeyBindings>
 
   <Symbols>
     <GuidSymbol name="guidAIAssistantPackage" value="{72094a93-38fb-4936-af38-b832374315eb}" />
@@ -150,6 +182,11 @@
       <IDSymbol name="cmdidOpenWarningTodo"  value="0x0108" />
       <IDSymbol name="cmdidOpenSamTodo"      value="0x0120" />
       <IDSymbol name="cmdidOpenManual"       value="0x0130" />
+      <IDSymbol name="cmdidOpenCodeAtlas"             value="0x0140" />
+      <IDSymbol name="cmdidShowInCodeAtlas"           value="0x0141" />
+      <IDSymbol name="cmdidShowCallGraphInCodeAtlas"  value="0x0142" />
     </GuidSymbol>
+
+    <GuidSymbol name="guidSourceCodeTextEditor" value="{8b382828-6202-11d1-8870-0000f87579d2}" />
   </Symbols>
 </CommandTable>

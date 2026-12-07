@@ -34,5 +34,11 @@ namespace AIAssistant
         public const int cmdidGenerateCode = 0x0105;
         public const int cmdidOpenChat = 0x0106;
         public const int cmdidSettings = 0x0107;
+        public const int cmdidOpenWarningTodo = 0x0108;
+        public const int cmdidOpenSamTodo = 0x0120;
+        public const int cmdidOpenManual = 0x0130;
+        public const int cmdidOpenCodeAtlas = 0x0140;
+        public const int cmdidShowInCodeAtlas = 0x0141;
+        public const int cmdidShowCallGraphInCodeAtlas = 0x0142;
     }
 }

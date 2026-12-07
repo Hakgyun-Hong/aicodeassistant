@@ -101,6 +101,15 @@
     <Compile Include="ManualEditorPanel.cs" />
     <Compile Include="ManualToolWindow.cs" />
     <Compile Include="OpenManualCommand.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasModels.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasParser.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasLayoutEngine.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasScene.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasCanvas.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasVsBridge.cs" />
+    <Compile Include="CodeAtlas\CodeAtlasPanel.cs" />
+    <Compile Include="CodeAtlasToolWindow.cs" />
+    <Compile Include="OpenCodeAtlasCommand.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="source.extension.vsixmanifest">
@@ -119,6 +128,7 @@
     <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
     <Reference Include="WindowsBase" />
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />
